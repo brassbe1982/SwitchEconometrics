@@ -37,7 +37,7 @@ Estimators, results and the user interface are unchanged from 1.0.0.
 
 | Environment | Version | Result |
 | --- | --- | --- |
-| Local: Windows 11 Pro, R 4.6.2, `R CMD check --as-cran` | 1.0.1 | to be filled in after the checks |
+| Local: Windows 11 Pro, R 4.6.2, `R CMD check --as-cran` | 1.0.1 | 0 errors, 0 warnings, 1 note (V8, below) |
 | GitHub Actions: Windows, macOS and Ubuntu; R release, devel and oldrel-1 | 1.0.1 | to be filled in after the checks |
 | win-builder R-release and R-devel | 1.0.1 | to be filled in after the checks |
 
