@@ -58,7 +58,19 @@ and a record in \code{fit$na_report}; \code{"fail"} makes them an error.}
 \item{...}{Not used; unknown arguments give an error.}
 }
 \value{
-An object of class \code{switch_fit}.
+An object of class \code{switch_fit} (also returned by \code{esr()}): a list
+with, among others, \code{coefficients} (natural-scale estimates: selection
+coefficients, then each regime's outcome coefficients, \code{sigma} and
+\code{rho}), \code{vcov} and \code{vcov_type}, \code{loglik} (\code{NA} for two-step fits),
+\code{npar}, \code{nobs}, \code{n_regime}, \code{method}, \code{convergence}, \code{starts},
+\code{diagnostics} (Hessian eigenvalues, condition number, boundary and
+convergence flags), \code{identification} (the \code{\link[=switch_validate]{switch_validate()}} checks),
+\code{two_step}, the specification \code{spec}, the parameter map \code{map}, the
+estimation data \code{data} (when \code{control$keep_data} is \code{TRUE}), \code{terms},
+\code{na_report}, \code{weights}, \code{cluster} and a reproducibility \code{record} (date,
+R and package versions, call, controls, seed, optimiser path). Use the
+accessor methods (\code{\link[=coef.switch_fit]{coef.switch_fit()}}, \code{\link[=vcov.switch_fit]{vcov.switch_fit()}},
+\code{\link[=summary.switch_fit]{summary.switch_fit()}}, ...) rather than the list elements.
 }
 \description{
 Estimates the classical binary endogenous switching regression by

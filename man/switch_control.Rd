@@ -61,7 +61,11 @@ later by \code{predict()} without new data, the bootstrap and \code{update()}).}
 \item{trace}{Reserved for progress output (0 = silent).}
 }
 \value{
-A list of class \code{switch_control}.
+A list of class \code{switch_control} with one element per argument
+(\code{starts}, \code{maxit}, \code{gradient_tolerance}, \code{reltol}, \code{optimizer},
+\code{start}, \code{perturb_sd}, \code{seed}, \code{boundary_rho}, \code{hessian_condition},
+\code{keep_data}, \code{trace}), checked and stored for \code{\link[=switch_fit]{switch_fit()}}. The value
+used by a fit is kept in \code{fit$record$control}.
 }
 \description{
 Settings of the FIML optimisation: multistart, optimiser, convergence

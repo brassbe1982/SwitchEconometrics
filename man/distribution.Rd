@@ -2,9 +2,12 @@
 % Please edit documentation in R/dist_interface.R
 \name{distribution}
 \alias{distribution}
+\alias{print.se_distribution}
 \title{Probability distributions of the distribution engine}
 \usage{
 distribution(name, parameters = list())
+
+\method{print}{se_distribution}(x, ...)
 }
 \arguments{
 \item{name}{Name of the distribution family. Version 0.2.0 provides
@@ -16,12 +19,18 @@ naming the generation that adds them.}
 parameters take their defaults (Gaussian: \code{location = 0}, \code{scale = 1}).
 Values are checked against the parameter domain (for example
 \code{scale > 0}).}
+
+\item{x}{An \code{se_distribution} object.}
+
+\item{...}{Not used.}
 }
 \value{
 An object of class \code{se_distribution}: a list with elements
 \code{name}, \code{parameters}, \code{margin} (the family) and the functions
 \code{pdf(x)}, \code{cdf(q, lower.tail = TRUE)}, \code{quantile(p)}, \code{rng(n)},
 \code{logpdf(x)} and \code{logcdf(q, lower.tail = TRUE)}.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Creates a distribution from the distribution engine of SwitchEconometrics

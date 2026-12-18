@@ -53,6 +53,7 @@ switch_diagnostics <- function(object, ...) {
 }
 
 #' @rdname switch_diagnostics
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.switch_diagnostics <- function(x, ...) {
   c1 <- x$computational

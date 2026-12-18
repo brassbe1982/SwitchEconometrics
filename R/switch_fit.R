@@ -65,7 +65,19 @@
 #'   and a record in `fit$na_report`; `"fail"` makes them an error.
 #' @param control Numerical controls from [switch_control()].
 #' @param ... Not used; unknown arguments give an error.
-#' @return An object of class `switch_fit`.
+#' @return An object of class `switch_fit` (also returned by `esr()`): a list
+#'   with, among others, `coefficients` (natural-scale estimates: selection
+#'   coefficients, then each regime's outcome coefficients, `sigma` and
+#'   `rho`), `vcov` and `vcov_type`, `loglik` (`NA` for two-step fits),
+#'   `npar`, `nobs`, `n_regime`, `method`, `convergence`, `starts`,
+#'   `diagnostics` (Hessian eigenvalues, condition number, boundary and
+#'   convergence flags), `identification` (the [switch_validate()] checks),
+#'   `two_step`, the specification `spec`, the parameter map `map`, the
+#'   estimation data `data` (when `control$keep_data` is `TRUE`), `terms`,
+#'   `na_report`, `weights`, `cluster` and a reproducibility `record` (date,
+#'   R and package versions, call, controls, seed, optimiser path). Use the
+#'   accessor methods ([coef.switch_fit()], [vcov.switch_fit()],
+#'   [summary.switch_fit()], ...) rather than the list elements.
 #' @references
 #' Heckman, J. J. (1979). Sample selection bias as a specification error.
 #' *Econometrica*, 47(1), 153--161. \doi{10.2307/1912352}

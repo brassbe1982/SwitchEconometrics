@@ -163,6 +163,7 @@ switch_effects <- function(object, effects = c("ATT", "ATU", "ATE", "TH", "BH"),
 }
 
 #' @rdname switch_effects
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.switch_effects <- function(x, digits = 4L, ...) {
   r1 <- x$regimes[2L]; r0 <- x$regimes[1L]

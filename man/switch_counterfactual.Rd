@@ -45,6 +45,8 @@ baseline, scenario and change, with standard errors and intervals; the
 change in the share in regime 1), \code{individual} (per-observation
 probabilities, expectations and changes) and \code{quantiles} of the
 per-observation changes.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Compares the expected outcome under the observed regime assignment with

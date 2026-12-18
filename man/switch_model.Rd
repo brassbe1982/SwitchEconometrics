@@ -2,6 +2,8 @@
 % Please edit documentation in R/switch_model.R
 \name{switch_model}
 \alias{switch_model}
+\alias{format.switch_spec}
+\alias{print.switch_spec}
 \title{Specify an endogenous switching model}
 \usage{
 switch_model(
@@ -15,6 +17,10 @@ switch_model(
   family = NULL,
   identification = "auto"
 )
+
+\method{format}{switch_spec}(x, ...)
+
+\method{print}{switch_spec}(x, ...)
 }
 \arguments{
 \item{selection}{Two-sided formula of the selection equation. The response
@@ -48,9 +54,20 @@ in Generation 1.}
 formulas) or a character vector of variables declared as exclusion
 restrictions. Declared variables must appear in the selection equation
 and in no outcome equation.}
+
+\item{x}{A \code{switch_spec} object.}
+
+\item{...}{Not used.}
 }
 \value{
-An object of class \code{switch_spec}.
+\code{switch_model()}: an object of class \code{switch_spec}, a list with
+\code{model}, \code{regimes}, \code{selection} (formula and family), \code{outcomes} (one
+formula and family per regime), \code{observation}, \code{dependence}, \code{family},
+\code{identification} (the detected or declared exclusion restrictions) and
+the \code{call}. It is passed to \code{\link[=switch_fit]{switch_fit()}} as \code{model}.
+
+\code{format()}: a character vector with one line per element of the
+specification. \code{print()}: \code{x}, invisibly, after printing that summary.
 }
 \description{
 Builds and validates the specification of a switching model without data:

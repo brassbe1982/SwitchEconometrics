@@ -71,6 +71,9 @@ logLik.switch_fit <- function(object, ...) {
 #' @export
 nobs.switch_fit <- function(object, ...) object$nobs
 
+#' @return The `print()` methods for `switch_fit` objects, for their estimation
+#'   data (`fit$data`, class `switch_data`) and for their parameter map
+#'   (`fit$map`, class `se_parmap`) print a summary and return `x`, invisibly.
 #' @rdname switch_fit-methods
 #' @export
 print.switch_fit <- function(x, digits = max(3L, getOption("digits") - 3L),

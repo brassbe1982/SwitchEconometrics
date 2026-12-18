@@ -211,6 +211,10 @@ se_parse_hypothesis <- function(hypothesis, names) {
   list(R = R, r = vapply(rows, `[[`, numeric(1), "r"), labels = hypothesis)
 }
 
+#' @rdname switch_test
+#' @param x A `switch_test` object.
+#' @param digits Number of significant digits printed.
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.switch_test <- function(x, digits = 4L, ...) {
   title <- switch(x$type, lr_independence = "Likelihood-ratio test",

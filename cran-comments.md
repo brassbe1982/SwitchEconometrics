@@ -1,28 +1,50 @@
-## Submission
+## Resubmission
 
-SwitchEconometrics 1.0.0. This is a new submission: the first release of the
-package.
+SwitchEconometrics 1.0.1. This is a resubmission of a new package: version
+1.0.0 was submitted on 23 November 2026 and reviewed by Leonie Gamer on 17
+December 2026.
 
-SwitchEconometrics estimates endogenous switching regression models (the
-classical binary model in this release): FIML and two-step estimation,
-identification checks, treatment effects and counterfactual scenarios.
+The review asked:
+
+> Please always make sure to reset to user's options(), working directory
+> or par() after you changed it in examples and vignettes and demos.
+> -> inst/doc/classical-esr.R, etc.
+
+What was changed:
+
+- The three vignettes (`classical-esr`, `treatment-effects` and
+  `simulation-validation`) set `options(width = 90)` in their set-up chunk.
+  They now save the user's value with `old_options <- options(width = 90)`
+  and restore it in a final chunk with `options(old_options)`.
+- No example, vignette, test or package function changes the working
+  directory or `par()`, and no other `options()` call exists in the
+  package. When a function that draws random numbers is given a seed
+  (`switch_bootstrap()`, the multistart perturbations of `switch_fit()`),
+  it restores the user's random-number state on exit.
+
+We also completed the help pages:
+
+- six registered S3 methods without a help page are now documented
+  (`print` and `format` for `switch_spec`, and `print` for `switch_test`,
+  `se_distribution`, `switch_data` and `se_parmap`);
+- the `\value` sections of `switch_fit()`/`esr()`, `switch_model()` and
+  `switch_control()` describe the components of the returned objects;
+- every page with a `print()` method states that it returns `x` invisibly.
+
+Estimators, results and the user interface are unchanged from 1.0.0.
 
 ## Test environments
 
 | Environment | Version | Result |
 | --- | --- | --- |
-| Local: Windows 11 Pro, R 4.6.2, `R CMD check --as-cran` | 1.0.0 | 0 errors, 0 warnings, 1 note (V8, below) |
-| GitHub Actions: Windows, macOS and Ubuntu; R release, devel and oldrel-1 | 1.0.0 | all 9 jobs pass (run 5, 23 Nov 2026) |
-| win-builder R-release (R 4.6.2) and R-devel (r90926) | 1.0.0 | 0 errors, 0 warnings, 1 note each (below) |
-| macOS builder | 1.0.0 | upload refused by the service (HTTP 502, 23 Nov 2026); the macOS jobs of GitHub Actions stand in |
-
-The macOS R-devel job of GitHub Actions checks without the suggested
-packages: the suggested benchmark package `sampleSelection` needs Matrix,
-which did not compile from source on that runner in November 2026.
+| Local: Windows 11 Pro, R 4.6.2, `R CMD check --as-cran` | 1.0.1 | to be filled in after the checks |
+| GitHub Actions: Windows, macOS and Ubuntu; R release, devel and oldrel-1 | 1.0.1 | to be filled in after the checks |
+| win-builder R-release and R-devel | 1.0.1 | to be filled in after the checks |
 
 ## R CMD check results
 
-0 errors | 0 warnings | 1 note
+To be filled in after the checks. For 1.0.0 the result was 0 errors, 0
+warnings and 1 note:
 
 - **"New submission".**
 - **"Possibly misspelled words in DESCRIPTION": Falco, Heckman, Lokshin,
@@ -32,16 +54,14 @@ which did not compile from source on that runner in November 2026.
 
 Locally there is also "Skipping checking math rendering: package 'V8'
 unavailable". V8 is not installed on the development machine.
-win-builder, which has V8, checks the HTML manual without a note.
 
 ## Tests and examples
 
 - Every example runs in under 1 second.
-- The test suite takes under 1 minute on CRAN (27-28 s on win-builder).
-  Longer tests are skipped on CRAN with `skip_on_cran()`.
+- The test suite takes under 1 minute on CRAN. Longer tests are skipped on
+  CRAN with `skip_on_cran()`.
 - The vignettes take about 20 seconds in total. Heavier results (the Monte
-  Carlo study and the benchmarks) are precomputed and quoted in the text;
-  they are not recomputed when the vignettes are built.
+  Carlo study and the benchmarks) are precomputed and quoted in the text.
 
 ## Downstream dependencies
 

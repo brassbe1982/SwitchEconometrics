@@ -91,10 +91,12 @@ results are in the folder `04_Validation/` of the source repository:
 
 ## Status
 
-**Version 1.0.0: Generation 1 complete.**
+**Version 1.0.1: Generation 1 complete.**
 - All six acceptance criteria of Generation 1 are met. The evidence is in
   `04_Validation/results/EVIDENCE_G1.md`.
-- Version 1.0.0 is prepared for submission to CRAN.
+- Version 1.0.1 answers the CRAN review of the first submission (1.0.0):
+  the vignettes restore the options they change, and the help pages are
+  completed. The code is that of 1.0.0.
 
 Changes are described in `NEWS.md`.
 

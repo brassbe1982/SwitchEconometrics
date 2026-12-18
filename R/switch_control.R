@@ -32,7 +32,11 @@
 #' @param keep_data Keep the estimation data in the fitted object (needed
 #'   later by `predict()` without new data, the bootstrap and `update()`).
 #' @param trace Reserved for progress output (0 = silent).
-#' @return A list of class `switch_control`.
+#' @return A list of class `switch_control` with one element per argument
+#'   (`starts`, `maxit`, `gradient_tolerance`, `reltol`, `optimizer`,
+#'   `start`, `perturb_sd`, `seed`, `boundary_rho`, `hessian_condition`,
+#'   `keep_data`, `trace`), checked and stored for [switch_fit()]. The value
+#'   used by a fit is kept in `fit$record$control`.
 #' @examples
 #' switch_control(starts = 5, gradient_tolerance = 1e-8)
 #' @export

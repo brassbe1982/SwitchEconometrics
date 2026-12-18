@@ -114,6 +114,10 @@ distribution <- function(name, parameters = list()) {
     class = "se_distribution")
 }
 
+#' @rdname distribution
+#' @param x An `se_distribution` object.
+#' @param ... Not used.
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.se_distribution <- function(x, ...) {
   pv <- vapply(x$parameters, function(v)

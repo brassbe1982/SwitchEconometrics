@@ -180,6 +180,7 @@ switch_counterfactual <- function(object,
 }
 
 #' @rdname switch_counterfactual
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.switch_counterfactual <- function(x, digits = 4L, ...) {
   lab <- switch(x$scenario,

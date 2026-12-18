@@ -93,6 +93,7 @@ se_lr_nested <- function(a, b, na, nb) {
 }
 
 #' @rdname switch_compare
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.switch_comparison <- function(x, digits = 4L, ...) {
   tb <- x$table

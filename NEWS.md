@@ -1,3 +1,22 @@
+# SwitchEconometrics 1.0.1
+
+Resubmission after the CRAN review of 1.0.0 (17 December 2026). No change
+to estimators, results or the user interface.
+
+* **Vignettes:** the three vignettes now restore the user's `options()`
+  after setting `width = 90` (`old_options <- options(width = 90)` at the
+  start, `options(old_options)` at the end).
+* **Help pages:**
+  - the S3 methods `print.switch_spec()`, `format.switch_spec()`,
+    `print.switch_test()`, `print.se_distribution()`, `print.switch_data()`
+    and `print.se_parmap()` are now documented, on the pages of
+    `switch_model()`, `switch_test()`, `distribution()` and the
+    `switch_fit` methods;
+  - the `\value` sections of `switch_fit()` and `esr()`, `switch_model()`
+    and `switch_control()` describe the returned objects' components;
+  - every page with a `print()` method states that it returns `x`
+    invisibly.
+
 # SwitchEconometrics 1.0.0
 
 First release for CRAN: Generation 1, the classical binary endogenous

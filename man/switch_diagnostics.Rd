@@ -19,6 +19,8 @@ switch_diagnostics(object, ...)
 \value{
 An object of class \code{switch_diagnostics} with components
 \code{computational} and \code{statistical}.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Separates computational diagnostics (convergence, gradient, Hessian

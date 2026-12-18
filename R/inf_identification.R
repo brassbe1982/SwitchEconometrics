@@ -313,6 +313,7 @@ se_validate_core <- function(spec, sd, fit = NULL) {
 }
 
 #' @rdname switch_validate
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.switch_validation <- function(x, ...) {
   cat("Identification checks (SwitchEconometrics)",

@@ -27,6 +27,8 @@ switch_compare(..., test = c("lr", "none"))
 \value{
 \code{switch_compare()}: an object of class \code{switch_comparison} with
 \code{table} and \code{tests}. \code{anova()}: an \code{anova} data frame.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Tabulates log-likelihood, number of parameters, AIC, BIC, the correlations

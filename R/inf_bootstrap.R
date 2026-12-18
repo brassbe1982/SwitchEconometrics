@@ -315,6 +315,7 @@ se_refit <- function(object, sd) {
 }
 
 #' @rdname switch_bootstrap
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.switch_bootstrap <- function(x, digits = 4L, ...) {
   cat(sprintf("Bootstrap of a %s fit: %s, %d replicates (%d successful%s), %s\n",

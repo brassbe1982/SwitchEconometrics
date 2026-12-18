@@ -55,6 +55,8 @@ An object of class \code{switch_effects} with elements \code{table}
 (effect, group, estimate, std_error, statistic, p_value, lower, upper),
 \code{means} (the 2 x 2 table of group means with group sizes, per group),
 \code{ate_weighted}, \code{individual} (if requested) and \code{definitions}.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Computes the four conditional expectations of the potential outcomes and

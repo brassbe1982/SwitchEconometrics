@@ -30,6 +30,8 @@ switch_validate(
 An object of class \code{switch_validation} with a \code{table} of the
 checks (code, check, status, value, message) and a \code{classification} of
 how each parameter group is identified.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Runs the identification checks of the package's identification

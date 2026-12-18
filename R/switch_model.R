@@ -41,7 +41,14 @@
 #'   formulas) or a character vector of variables declared as exclusion
 #'   restrictions. Declared variables must appear in the selection equation
 #'   and in no outcome equation.
-#' @return An object of class `switch_spec`.
+#' @return `switch_model()`: an object of class `switch_spec`, a list with
+#'   `model`, `regimes`, `selection` (formula and family), `outcomes` (one
+#'   formula and family per regime), `observation`, `dependence`, `family`,
+#'   `identification` (the detected or declared exclusion restrictions) and
+#'   the `call`. It is passed to [switch_fit()] as `model`.
+#'
+#'   `format()`: a character vector with one line per element of the
+#'   specification. `print()`: `x`, invisibly, after printing that summary.
 #' @seealso [distribution()]
 #' @references
 #' Lokshin, M. and Sajaia, Z. (2004). Maximum likelihood estimation of
@@ -176,6 +183,9 @@ switch_model <- function(selection, outcomes, regimes = 2L, model = "esr",
     call = cl), class = "switch_spec")
 }
 
+#' @rdname switch_model
+#' @param x A `switch_spec` object.
+#' @param ... Not used.
 #' @export
 format.switch_spec <- function(x, ...) {
   lab <- c("Model", "Observation", "Selection", "Dependence", "Excluded",
@@ -200,6 +210,7 @@ format.switch_spec <- function(x, ...) {
             paste(names(ex), ex, sep = ": ", collapse = " | ")))
 }
 
+#' @rdname switch_model
 #' @export
 print.switch_spec <- function(x, ...) {
   cat(format(x), sep = "\n")

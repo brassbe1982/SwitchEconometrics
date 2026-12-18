@@ -118,6 +118,7 @@ summary.switch_fit <- function(object, level = 0.95, ...) {
 }
 
 #' @rdname switch_fit-summary
+#' @return `print()`: `x`, invisibly, after printing it.
 #' @export
 print.summary.switch_fit <- function(x, digits = max(3L, getOption("digits") - 3L),
                                      ...) {

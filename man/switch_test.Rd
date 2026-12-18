@@ -2,6 +2,7 @@
 % Please edit documentation in R/inf_tests.R
 \name{switch_test}
 \alias{switch_test}
+\alias{print.switch_test}
 \title{Tests of selection on unobservables and linear hypotheses}
 \usage{
 switch_test(
@@ -10,6 +11,8 @@ switch_test(
   hypothesis = NULL,
   ...
 )
+
+\method{print}{switch_test}(x, digits = 4L, ...)
 }
 \arguments{
 \item{object}{A \code{switch_fit}.}
@@ -19,10 +22,16 @@ switch_test(
 \item{hypothesis}{For \code{type = "wald"}: the hypothesis.}
 
 \item{...}{Not used.}
+
+\item{x}{A \code{switch_test} object.}
+
+\item{digits}{Number of significant digits printed.}
 }
 \value{
 An object of class \code{switch_test} with elements \code{statistic}, \code{df},
 \code{p_value}, \code{hypothesis}, \code{type} and \code{note}.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Likelihood-ratio and Wald tests of \eqn{H_0: \rho_1 = \rho_0 = 0} (no

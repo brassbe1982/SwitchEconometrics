@@ -148,6 +148,7 @@ se_par_expand <- function(map, theta_free) {
 
 se_par_reduce <- function(map, theta_w) theta_w[se_par_free(map)]
 
+#' @rdname switch_fit-methods
 #' @export
 print.se_parmap <- function(x, ...) {
   e <- x$elements

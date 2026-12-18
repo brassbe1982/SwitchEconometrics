@@ -305,6 +305,7 @@ se_build_data <- function(spec, data, weights = NULL, cluster = NULL,
     na_report = na_report), class = "switch_data")
 }
 
+#' @rdname switch_fit-methods
 #' @export
 print.switch_data <- function(x, ...) {
   cat(sprintf("Switching data: %d observations (%s), %d selection columns,",

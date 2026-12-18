@@ -57,6 +57,8 @@ intervals reflect the sampling variation of the covariates).}
 An object of class \code{switch_bootstrap} with elements \code{replicates}
 (successful replicates x parameters), \code{estimate}, \code{bias}, \code{se}, \code{vcov},
 \code{ci_percentile}, \code{ci_normal}, \code{failures} and the settings.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 Re-estimates the model on \code{R} bootstrap samples and returns bootstrap

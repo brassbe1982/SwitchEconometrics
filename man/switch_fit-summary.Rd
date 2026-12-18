@@ -37,6 +37,8 @@
 \value{
 \code{confint()}: matrix with lower and upper limits.
 \code{summary()}: object of class \code{summary.switch_fit}.
+
+\code{print()}: \code{x}, invisibly, after printing it.
 }
 \description{
 \code{confint()} gives Wald confidence intervals. With

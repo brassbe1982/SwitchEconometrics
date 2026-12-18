@@ -9,7 +9,7 @@ vignette: >
 
 ```{r setup, include = FALSE}
 knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
-options(width = 90)
+old_options <- options(width = 90)
 ```
 
 This vignette summarises the evidence on how the SwitchEconometrics
@@ -204,3 +204,7 @@ colMeans(res[, -seq_along(truth)])   # coverage per parameter
   *Econometrica*, 47(1), 153-161.
 - Toomet, O. and Henningsen, A. (2008). Sample selection models in R:
   package sampleSelection. *Journal of Statistical Software*, 27(7), 1-23.
+
+```{r reset-options, include = FALSE}
+options(old_options)
+```
