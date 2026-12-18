@@ -38,13 +38,12 @@ Estimators, results and the user interface are unchanged from 1.0.0.
 | Environment | Version | Result |
 | --- | --- | --- |
 | Local: Windows 11 Pro, R 4.6.2, `R CMD check --as-cran` | 1.0.1 | 0 errors, 0 warnings, 1 note (V8, below) |
-| GitHub Actions: Windows, macOS and Ubuntu; R release, devel and oldrel-1 | 1.0.1 | to be filled in after the checks |
-| win-builder R-release and R-devel | 1.0.1 | to be filled in after the checks |
+| GitHub Actions: Windows, macOS and Ubuntu; R release, devel and oldrel-1 | 1.0.1 | 8 of 9 jobs pass (run 11, 18 Dec 2026); the macOS R-devel job did not run: GitHub assigned it no runner (capacity constraints) and cancelled it |
+| win-builder R-release (R 4.6.2) and R-devel (r91109) | 1.0.1 | 0 errors, 0 warnings, 1 note each (below) |
 
 ## R CMD check results
 
-To be filled in after the checks. For 1.0.0 the result was 0 errors, 0
-warnings and 1 note:
+0 errors | 0 warnings | 1 note
 
 - **"New submission".**
 - **"Possibly misspelled words in DESCRIPTION": Falco, Heckman, Lokshin,
@@ -54,6 +53,7 @@ warnings and 1 note:
 
 Locally there is also "Skipping checking math rendering: package 'V8'
 unavailable". V8 is not installed on the development machine.
+win-builder, which has V8, checks the HTML manual without a note.
 
 ## Tests and examples
 
