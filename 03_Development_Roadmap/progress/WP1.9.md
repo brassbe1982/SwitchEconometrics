@@ -78,7 +78,7 @@ TriCopula:
 - `tools/compare_mc_runs.R`;
 - `tools/CRAN_RELEASE_GUIDE.md` (access, release schedule for all six
   generations, procedure, pitfalls);
-- the skill `.claude/skills/switch-cran-release/SKILL.md`.
+- the release procedure for the maintainer (outside the repository).
 
 **Results:**
 

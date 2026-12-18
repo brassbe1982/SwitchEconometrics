@@ -27,11 +27,11 @@ supplies the benchmark software list and the core references.
 
 **Workspace.** Cleared. Everything that was here (a copy of the earlier
 TriCopula project: package, manuscript, JSS submission, simulation and
-validation runs, GJRM sources, CRAN scripts, a TriCopula-only Claude skill)
+validation runs, GJRM sources, CRAN scripts, a TriCopula-only release procedure)
 was moved, unchanged, to `_ARCHIVE_for_manual_deletion_2026-11-22/` (18
 items; file counts verified before and after). The original TriCopula
 project is untouched in its own folder,
-`Claude workspace/TriCopula Development Environment`.
+`TriCopula Development Environment`.
 
 **Toolchain on this machine.**
 
